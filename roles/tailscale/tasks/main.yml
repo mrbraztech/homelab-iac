@@ -50,13 +50,14 @@
   changed_when: false
   failed_when: false
 
-- name: Authenticate Tailscale node
+- name: Authenticate Tailscale node with OAuth client secret
   ansible.builtin.command: >-
     tailscale up
     --hostname={{ tailscale_hostname }}
-    --authkey={{ tailscale_auth_key }}
+    --auth-key={{ tailscale_oauth_secret }}?ephemeral=false&preauthorized=true
     {{ tailscale_extra_args }}
   changed_when: true
+  no_log: true
   when: tailscale_status.rc != 0
 
 - name: Enable IPv4 forwarding

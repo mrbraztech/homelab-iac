@@ -1,0 +1,4 @@
+---
+tailscale_extra_args: >-
+  --advertise-routes=192.168.10.0/24
+  --advertise-tags=tag:vpn

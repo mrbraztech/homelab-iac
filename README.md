@@ -310,7 +310,7 @@ Sensitive values stored in `inventories/lab/host_vars/<host>/vault.yml` (Ansible
 | nas | `vault_proxmox_user`, `vault_proxmox_password`, `vault_minio_access_key`, `vault_minio_secret_key`, `vault_postgres_password`, `vault_immich_password`, `vault_nextcloud_password`, `vault_vaultwarden_password` |
 | tools | `vault_pgadmin_password` |
 | dns | `vault_pihole_password` |
-| vpn | `vault_tailscale_auth_key` |
+| vpn | `vault_tailscale_oauth_secret` |
 | cloud | `vault_nextcloud_db_password`, `vault_nextcloud_admin_password` |
 | docserver | `vault_onlyoffice_jwt_secret` |
 | media | `vault_immich_db_password`, `vault_immich_jwt_secret` |

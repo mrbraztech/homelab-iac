@@ -1,4 +1,4 @@
 ---
 tailscale_hostname: vpn
-tailscale_auth_key: "{{ vault_tailscale_auth_key }}"
+tailscale_oauth_secret: "{{ vault_tailscale_oauth_secret }}"
 tailscale_extra_args: ""
