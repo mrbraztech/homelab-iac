@@ -7,6 +7,7 @@ USER root
 # Python, pip and tools required by Ansible and OpenTofu.
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
+        nano \
         bash-completion \
         gnupg \
         python3 \

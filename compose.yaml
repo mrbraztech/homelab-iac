@@ -23,6 +23,7 @@ services:
       SSH_AUTH_SOCK: /ssh-agent
 
       GIT_TERMINAL_PROMPT: "0"
+      EDITOR: "nano"
 
       # Keep Ansible temporary files inside the container user's home.
       ANSIBLE_LOCAL_TEMP: /home/agent/.ansible/tmp
