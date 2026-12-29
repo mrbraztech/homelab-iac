@@ -1,7 +1,7 @@
 ---
 # Hearthlane Relay Docker deployment settings
 relay_repo_url: https://github.com/usehearthlane/hearthlane.git
-relay_repo_version: main
+relay_repo_version: v0.3.0
 relay_repo_dir: /opt/hearthlane
 relay_install_dir: /opt/relay
 relay_data_dir: /opt/relay/data
